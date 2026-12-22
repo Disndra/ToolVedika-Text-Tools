@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { siteConfig } from "@/config/site";
 import { TOOLS } from "@/config/tools";
 import { HomeClient } from "@/components/home/HomeClient";
-import { BenefitsAndFaq } from "@/components/home/BenefitsAndFaq";
 import { AdBanner } from "@/components/ads/AdBanner";
 import { JsonLd } from "@/components/seo/JsonLd";
 
@@ -33,7 +32,6 @@ export default function HomePage() {
     <>
       <JsonLd data={itemListLd} />
       <HomeClient />
-      <BenefitsAndFaq />
       <div className="mx-auto max-w-7xl px-4 pb-6 sm:px-6 lg:px-8">
         <AdBanner placement="footerAbove" variant="horizontal" />
       </div>
